@@ -50,6 +50,8 @@ location: "Osaka, Japan"
 相互作用のある系: 実在気体、物理量の計算、粒子密度関数と粒子分布間数  
 
 **12月16日**  
+相互作用のある系: 粒子密度関数と粒子分布間数、Lennard-Jones相互作用とvan der Waals気体  
+
 **12月23日**  
 **1月6日**  
 **1月13日**  
@@ -94,6 +96,19 @@ Quiz
 
 **Quiz 5(12月2日出題)**  
 凝縮相\\( ( T< T_c ) \\)において、励起状態を取っている粒子一つあたりのエントロピーを求めよ。
+
+**Quiz 6(12月9日出題)**  
+ある確率分布に従う確率変数\\( A\\)に対し、
+以下のように、左辺の\\( \beta \\)に対する級数展開を通じて、
+\\( \ell \\)次のキュムラント \\( \langle A^\ell \rangle_c \\)
+を定義する。
+$$
+\begin{equation}
+\log \left\langle e^{-\beta A} \right\rangle = \sum_{\ell=1}^\infty \dfrac{(-\beta)^\ell}{\ell!}
+\langle A^\ell \rangle_c
+\end{equation}
+$$
+このとき1次から3次のキュムラント\\( \langel A \rangle_c, \langle A^2 \rangle_c, \langle A^3 \rangle_c  \\)を1次から3次のモーメント\\( \langle A\rangle, \langle A^2\rangle, \langle A^# \rangle \\)の組み合わせで表せ。
 
 
 評価
