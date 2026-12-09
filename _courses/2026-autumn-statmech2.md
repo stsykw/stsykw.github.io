@@ -108,7 +108,7 @@ $$
 \langle A^\ell \rangle_c
 \end{equation}
 $$
-このとき1次から3次のキュムラント\\( \langel A \rangle_c, \langle A^2 \rangle_c, \langle A^3 \rangle_c  \\)を1次から3次のモーメント\\( \langle A\rangle, \langle A^2\rangle, \langle A^# \rangle \\)の組み合わせで表せ。
+このとき1次から3次のキュムラント\\( \langle A \rangle_c, \langle A^2 \rangle_c, \langle A^3 \rangle_c  \\)を1次から3次のモーメント\\( \langle A\rangle, \langle A^2\rangle, \langle A^# \rangle \\)の組み合わせで表せ。
 
 
 評価
