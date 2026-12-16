@@ -53,6 +53,8 @@ location: "Osaka, Japan"
 相互作用のある系: 粒子密度関数と粒子分布間数、Lennard-Jones相互作用とvan der Waals気体  
 
 **12月23日**  
+相互作用のある系: Lennard-Jones相互作用とvan der Waals気体、気液共存状態    
+
 **1月6日**  
 **1月13日**  
 **1月20日**  
@@ -109,6 +111,21 @@ $$
 \end{equation}
 $$
 このとき1次から3次のキュムラント\\( \langle A \rangle_c, \langle A^2 \rangle_c, \langle A^3 \rangle_c  \\)を1次から3次のモーメント\\( \langle A\rangle, \langle A^2\rangle, \langle A^3 \rangle \\)の組み合わせで表せ。
+
+**Quiz 7(12月16日出題)**  
+粒子間相互作用が存在する時、
+圧力の相互作用補正\\( p^{(ex)}\\)が
+$$
+\begin{equation}
+p^{(ex)} = - \dfrac{1}{3V}
+ \left\langle 
+\dfrac{1}{2}
+\sum_{i,j\, (i\ne j)}^{N} \phi'( \left\lvert \boldsymbol{q}_{ij}  \right\rvert)
+ \left\lvert \boldsymbol{q}_{ij}  \right\rvert
+  \right\rangle
+\end{equation}
+$$
+となることを見た。この期待値を動径分布関数\\( g (r) \\)を使った積分で表せ。
 
 
 評価
